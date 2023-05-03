@@ -2,7 +2,7 @@
  
 This file is to open a back-end node via Node.js protocol and allow a server to run on a local host. It will connect to a SQL database via postgres protocol.
 
-## function descriptions
+## Function descriptions
 
 removeChars(str) :  removes characters not needed for one of the objects we get from the database
 
